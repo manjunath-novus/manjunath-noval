@@ -129,8 +129,8 @@ A student-focused platform designed to make educational and career information e
 ## 05. / GITHUB ACTIVITY
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=manjunath-novus&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" height="165"/>
-  <img src="https://streak-stats.demolab.com?user=manjunath-novus&theme=tokyonight&hide_border=true" height="165"/>
+  <img src="https://github-readme-stats.vercel.app/api?username=manjunath-novus&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github&count_private=true" height="165"/>
+  <img src="https://streak-stats-lime.vercel.app?user=manjunath-novus&theme=tokyonight&hide_border=true&timezone=Asia%2FKolkata" height="165"/>
 </p>
 
 <p align="center">
