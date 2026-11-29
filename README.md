@@ -103,7 +103,7 @@ An AI-powered wardrobe and outfit recommendation application designed to make cl
 
 A student-focused platform designed to make educational and career information easier to discover.
 
-**Live application:** [Explore CareerPing](https://manjunath-novus.github.io/careerping)
+**Live application:** 
 
 **Engineering focus:**
 - Examination information.
