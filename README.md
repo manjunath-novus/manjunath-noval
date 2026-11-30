@@ -3,7 +3,7 @@
 <!-- ===================================================== -->
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:020617,50:0F172A,100:164E63&height=230&section=header&text=MANJUNATH%20HALLI&fontSize=48&fontColor=FFFFFF&fontAlignY=42&desc=SOFTWARE%20ENGINEERING%20%7C%20CLOUD%20%7C%20INNOVATION&descSize=14&descAlignY=63&animation=fadeIn" width="100%"/>
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:020617,50:0F172A,100:164E63&height=230&section=header&text=MANJUNATH&fontSize=48&fontColor=FFFFFF&fontAlignY=42&desc=SOFTWARE%20ENGINEERING%20%7C%20CLOUD%20%7C%20INNOVATION&descSize=14&descAlignY=63&animation=fadeIn" width="100%"/>
 </p>
 
 <h3 align="center">
